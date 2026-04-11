@@ -10,7 +10,7 @@
 - **SQLB4_DML** — SELECT + DML (INSERT, UPDATE, DELETE), изменение данных _(управление данными в OLTP-среде)_
 - **SQLB5_Snapshots** — Views, временные диапазоны, пропущенные даты, materialized views _(работа с историей данных и аналитическими представлениями)_
 - **SQLB6_Salesman_problem** (ex00, групповой проект) — Team Lead: проектирование графа и подготовка данных (CREATE TABLE, INSERT), база для рекурсивного решения TSP на SQL.
-- **SQLB7_Database_index** — Индексы и оптимизация PostgreSQL _(ускорение запросов и performance tuning)_
+- **SQLB7_Database_index** — Индексы и оптимизация PostgreSQL _(оптимизация производительности БД, ускорение запросов)_
 - **SQLB8_Integrating_features** — Constraints, sequences, production-структура БД _(проектирование надежной структуры базы данных)_
 - **SQLB9_OLAP** — Агрегации, GROUP BY, бизнес-метрики _(аналитика и построение отчетов)_
 - **SQLB10_Isolation_levels** — Транзакции, уровни изоляции, deadlocks _(конкурентный доступ и целостность данных)_
