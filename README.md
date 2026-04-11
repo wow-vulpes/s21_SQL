@@ -12,7 +12,7 @@
 - **SQLB6_Salesman_problem** (ex00, групповой проект) — Team Lead: проектирование графа и подготовка данных (CREATE TABLE, INSERT), база для рекурсивного решения TSP на SQL.
 - **SQLB7_Database_index** — Индексы и оптимизация PostgreSQL _(оптимизация производительности БД, ускорение запросов)_
 - **SQLB8_Integrating_features** — Constraints, sequences, production-структура БД _(проектирование надежной структуры базы данных)_
-- **SQLB9_OLAP** — Агрегации, GROUP BY, бизнес-метрики _(аналитика и построение отчетов)_
+- **SQLB9_OLAP** — Агрегации, GROUP BY
 - **SQLB10_Isolation_levels** — Транзакции, уровни изоляции, deadlocks _(конкурентный доступ и целостность данных)_
 - **SQLB11_Functions_and_procs** — Functions, triggers, audit, PL/pgSQL _(реализация бизнес-логики на уровне БД)_
 - **SQLB12_Warehouse_fundamentals** (ex00, групповой проект) — Team Lead: реализация ETL-логики в SQL с использованием CTE (актуальный курс валют, агрегация балансов, обработка NULL и построение аналитической витрины DWH).
